@@ -3,9 +3,12 @@ Welcome to the mitoo wiki!
 [Download mitoo executable](https://github.com/sanscreative/mitoo/releases/tag/1.0)
 
 
- --------------------------------------------------------
+
+--------------------------------------------------------
  Usage: MirrorTool folderlist.txt [push ,pull] [--hard ] 
 ----------------------Examples:-------------------------
+
+
 Usage:
 MirrorTool folderlist.txt pull --hard pulls content from 
                                  remote to local creating 
