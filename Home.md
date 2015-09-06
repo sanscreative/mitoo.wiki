@@ -16,10 +16,10 @@ c:\Users\guest\local\local_folder=d:\guest\remote\remote_folder
 lines starting with ";" will be regarded as comment.
 ***
 # STEP 3:
-Execute above downloaded 32 bit or 64 bit MirrorTool.exe by tying   
+on Command prompt execute above downloaded 32 bit or 64 bit version of MirrorTool.exe by tying   
 MirrorTool.exe folderlist.txt pull --hard 
 
-Done! "local_folder" is exact mirror of "remote_folder"
+Done! "local_folder" is now exact mirror of "remote_folder"
 
 #Options:
 * MirrorTool.exe folderlist.txt pull --hard  
@@ -28,16 +28,15 @@ Done! "local_folder" is exact mirror of "remote_folder"
 * MirrorTool.exe folderlist.txt push --hard  
 * MirrorTool.exe folderlist.txt push 
 
-Option "pull" pulls recent files **from remote to local ** 
-push pushes modified **local directory to remote**(left of = sign to right in configuration file).
---hard options creates exact mirror.  
-without --hard option source files not present on destination are preserved.
+*Option "pull" pulls recent files **from remote to local ** (folder after "=" folder before )
+*Option "push" pushes modified **local directory to remote**(folder before"=" folder after).
+*--hard options creates exact mirror.  
+*without --hard option source files not present on destination are preserved and not deleted.
 ##  Creating clickable version 
-Open New file with notepad and add appropriate option mentioned above followed by saving file as mitoo.bat.
-For example content of mitoo.bat could be following to create mirror 
-------- mitoo.bat ------------
-C:\Users\guest\test\mitoo-download\64bit\MirrorTool.exe "C:\Users\guest\test\folderlist.txt" pull --hard 
-
-Done!
+*Crete a batch file(say mitoo.bat)with appropriate option mentioned above.
+*For example content of mitoo.bat could be following to create mirror 
+*------- mitoo.bat ------------
+*C:\Users\guest\test\mitoo-download\64bit\MirrorTool.exe "C:\Users\guest\test\folderlist.txt" pull --hard 
+*Done!
 ## Scheduling synchronizaton
-add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours.
+*add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours.
