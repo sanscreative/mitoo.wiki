@@ -24,7 +24,7 @@ Done! "local_folder" is now exact mirror of "remote_folder"
 #Options:
 * MirrorTool.exe folderlist.txt pull --hard  
 * MirrorTool.exe folderlist.txt pull       
-* MirrorTool.exe folderlist.txt   same like above             
+* MirrorTool.exe folderlist.txt   same like pull             
 * MirrorTool.exe folderlist.txt push --hard  
 * MirrorTool.exe folderlist.txt push 
 
