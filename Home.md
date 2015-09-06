@@ -35,8 +35,12 @@ Done! "local_folder" is now exact mirror of "remote_folder"
 ##  Creating clickable version 
 *Crete a batch file(say mitoo.bat)with appropriate option mentioned above.
 *For example content of mitoo.bat could be following to create mirror 
-*------- mitoo.bat ------------
+
+***
+------- mitoo.bat ------------
 *C:\Users\guest\test\mitoo-download\64bit\MirrorTool.exe "C:\Users\guest\test\folderlist.txt" pull --hard 
 *Done!
 ## Scheduling synchronizaton
-*add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours.
+
+***
+add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours.
