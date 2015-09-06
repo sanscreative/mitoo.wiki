@@ -37,7 +37,7 @@ Done! "local_folder" is now exact mirror of "remote_folder"
 *For example content of mitoo.bat could be following to create mirror 
 
 ***
-------- mitoo.bat ------------
+*------- mitoo.bat ------------
 *C:\Users\guest\test\mitoo-download\64bit\MirrorTool.exe "C:\Users\guest\test\folderlist.txt" pull --hard 
 *Done!
 ## Scheduling synchronizaton
