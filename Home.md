@@ -28,14 +28,14 @@ Done! "local_folder" is now exact mirror of "remote_folder"
 * MirrorTool.exe folderlist.txt push --hard  
 * MirrorTool.exe folderlist.txt push 
 
-*Option "pull" pulls recent files **from remote to local ** (folder after "=" folder before )
-*Option "push" pushes modified **local directory to remote**(folder before"=" folder after).
-*--hard options creates exact mirror.  
-*without --hard option source files not present on destination are preserved and not deleted.
-## Creating clickable version 
+*** Option "pull" pulls recent files **from remote to local ** (folder after "=" folder before )
+*** Option "push" pushes modified **local directory to remote**(folder before"=" folder after).
+*** --hard options creates exact mirror.  
+*** without --hard option, source files not present on destination are preserved therefore not deleted.
+## 
+Creating clickable version 
 *** Crete a batch file(say mitoo.bat)with appropriate option mentioned above.
 *** For example content of mitoo.bat could be following to create mirror 
-***
 ***
  C:\Users\guest\64bit\MirrorTool.exe C:\Users\guest\folderlist.txt pull --hard 
 ***
