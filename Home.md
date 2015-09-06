@@ -29,9 +29,9 @@ Done! "local_folder" is now exact mirror of "remote_folder"
 * MirrorTool.exe folderlist.txt push 
 
 ***
- Option "pull" pulls recent **files from remote to local**(folder after "=" folder before )
+ Option "pull" pulls recent **files from remote to local**(folder after "=" to folder before )
 *** 
- Option "push" pushes modified **local directory to remote**(folder before"=" folder after).
+ Option "push" pushes modified **local directory to remote**(folder before"=" to folder after).
 ***
  --hard options creates exact mirror.  
 ***
