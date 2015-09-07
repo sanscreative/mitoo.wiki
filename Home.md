@@ -38,7 +38,7 @@ Done! "local_folder" is now exact mirror of "remote_folder"
  without --hard option, source files not present on destination are preserved therefore not deleted.
 ## Creating clickable version 
 ***
- Crete a batch file(say mitoo.bat)with appropriate option mentioned above.
+ Create a batch file(say mitoo.bat)with appropriate option mentioned above.
 ***
  For example content of mitoo.bat could be following to create mirror 
 ***
@@ -46,4 +46,5 @@ C:\Users\guest\64bit\MirrorTool.exe C:\Users\guest\folderlist.txt pull --hard
 Done!
 ## Scheduling synchronizaton
 ***
-Add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours.
+Add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours. 
+Use[Click here for How to schedule batch file run automaticallywindows  ](http://www.thewindowsclub.com/how-to-schedule-batch-file-run-automatically-windows-7)
