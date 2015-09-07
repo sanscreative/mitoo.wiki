@@ -47,4 +47,4 @@ Done!
 ## Scheduling synchronizaton
 ***
 Add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours. 
-Use[Click here for How to schedule batch file run automaticallywindows  ](http://www.thewindowsclub.com/how-to-schedule-batch-file-run-automatically-windows-7)
+[Click here for How to schedule batch file run automaticallywindows  ](http://www.thewindowsclub.com/how-to-schedule-batch-file-run-automatically-windows-7)
