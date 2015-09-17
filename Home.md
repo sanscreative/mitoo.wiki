@@ -22,11 +22,11 @@ MirrorTool.exe folderlist.txt pull --hard
 Done! "local_folder" is now exact mirror of "remote_folder"
 
 #Options:
-* MirrorTool.exe folderlist.txt pull --hard  
-* MirrorTool.exe folderlist.txt pull       
+* MirrorTool.exe folderlist.txt pull --hard  [OPTIONS]
+* MirrorTool.exe folderlist.txt pull --soft [OPTIONS]      
 * MirrorTool.exe folderlist.txt   same like pull             
-* MirrorTool.exe folderlist.txt push --hard  
-* MirrorTool.exe folderlist.txt push 
+* MirrorTool.exe folderlist.txt push --hard [OPTIONS] 
+* MirrorTool.exe folderlist.txt push --soft [OPTIONS]
 
 ***
  Option "pull" pulls recent **files from remote to local**(folder after "=" to folder before )
@@ -34,6 +34,8 @@ Done! "local_folder" is now exact mirror of "remote_folder"
  Option "push" pushes modified **local directory to remote**(folder before"=" to folder after).
 ***
  --hard options creates exact mirror.  
+***
+OPTIONS include  /XN  exclude Newer files, /XO exclude Older files during synchronization. 
 ***
  without --hard option, source files not present on destination are preserved therefore not deleted.
 ## Creating clickable version 
