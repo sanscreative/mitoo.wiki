@@ -50,3 +50,7 @@ Done!
 ***
 Add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours. 
 [Click here for How to schedule batch file run automatically on windows  ](http://www.thewindowsclub.com/how-to-schedule-batch-file-run-automatically-windows-7)
+
+***
+To copy files listed in file use following 
+for /f "delims=" %%i in (filelist.txt) do copy "%%i" destination_directory\ 
