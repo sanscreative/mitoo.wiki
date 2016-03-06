@@ -53,4 +53,5 @@ Add mitoo.bat in Windows Task Scheduler and adjust 5 minutes to 24 hours.
 
 ***
 To copy files listed in file use following 
-for /f "delims=" %%i in (filelist.txt) do copy "%%i" destination_directory\ 
+MirrorTool.exe filelist.txt collect dest_folder 
+ where filelist.txt lists files to copied in dest_folder.
